@@ -5,7 +5,7 @@
 <p>
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Project-Portfolio-Management-EPPM/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Project-Portfolio-Management-EPPM?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Project-Portfolio-Management-EPPM/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Project-Portfolio-Management-EPPM?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Project-Portfolio-Management-EPPM/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -59,76 +59,76 @@ The global Project Portfolio Management (PPM) and Enterprise Project Portfolio M
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[AppFlowy (`AppFlowy-IO/AppFlowy`)](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
+- **[AppFlowy (`AppFlowy-IO/AppFlowy`)](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub_Stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
   Modern open-source collaborative workspace and Notion-style project wiki housing project charters, engineering specs, meeting minutes, and portfolio documentation.
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Smartsheet and Airtable alternative turning PostgreSQL/MySQL/SQLite into collaborative relational spreadsheets with Kanban/Gantt views and capital budget rollups.
 
-- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** [![GitHub_Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
   Modern, high-velocity open-source Jira Align, Linear, and Asana alternative offering Cycles/sprints, Modules, hierarchical sub-issues, Timeline/Gantt views, and collaborative Pages.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source enterprise suite offering visual Kanban tasks, Gantt project timelines, timesheet billing, field service scheduling, and cross-departmental resource planning.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source business intelligence and portfolio analytics platform enabling PMO directors to build executive dashboards over project budgets, EVM metrics, and resource utilization.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP integrating multi-project Gantt tasks, employee timesheets, procurement, subcontracting, expense claims, and project profitability directly into General Ledger accounting.
 
-- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Fast, collaborative open-source knowledge base for enterprise PMO documentation, architecture decision records, and cross-program governance wikis.
 
-- **[Huly (`hcengineering/platform`)](https://github.com/hcengineering/platform)** [![GitHub stars](https://img.shields.io/github/stars/hcengineering/platform?style=social&color=white)](https://github.com/hcengineering/platform/stargazers)  
+- **[Huly (`hcengineering/platform`)](https://github.com/hcengineering/platform)** [![GitHub_Stars](https://img.shields.io/github/stars/hcengineering/platform?style=social&color=white)](https://github.com/hcengineering/platform/stargazers)  
   All-in-one open-source enterprise workspace (ClickUp/Linear/Slack alternative) uniting portfolio/project tracking, Kanban/list views, real-time team chat, Notion-like docs, and GitHub synchronization.
 
-- **[Focalboard (`mattermost-community/focalboard`)](https://github.com/mattermost-community/focalboard)** [![GitHub stars](https://img.shields.io/github/stars/mattermost-community/focalboard?style=social&color=white)](https://github.com/mattermost-community/focalboard/stargazers)  
+- **[Focalboard (`mattermost-community/focalboard`)](https://github.com/mattermost-community/focalboard)** [![GitHub_Stars](https://img.shields.io/github/stars/mattermost-community/focalboard?style=social&color=white)](https://github.com/mattermost-community/focalboard/stargazers)  
   Open-source, self-hosted project management tool providing Board, Table, Gallery, and Calendar views as an alternative to Trello, Notion, and Asana.
 
-- **[Teable (`teableio/teable`)](https://github.com/teableio/teable)** [![GitHub stars](https://img.shields.io/github/stars/teableio/teable?style=social&color=white)](https://github.com/teableio/teable/stargazers)  
+- **[Teable (`teableio/teable`)](https://github.com/teableio/teable)** [![GitHub_Stars](https://img.shields.io/github/stars/teableio/teable?style=social&color=white)](https://github.com/teableio/teable/stargazers)  
   Next-generation open-source Postgres-backed no-code database with spreadsheet-like speed for managing large-scale project portfolios, budgets, and resource registries.
 
-- **[OpenProject (`opf/openproject`)](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
+- **[OpenProject (`opf/openproject`)](https://github.com/opf/openproject)** [![GitHub_Stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
   Flagship enterprise-grade open-source Project and Portfolio Management (PPM) platform built with Ruby on Rails and Angular featuring multi-project Gantt charts, WBS hierarchies, Agile/Scrum boards, time/cost budgeting, and wiki docs.
 
-- **[Planka (`plankanban/planka`)](https://github.com/plankanban/planka)** [![GitHub stars](https://img.shields.io/github/stars/plankanban/planka?style=social&color=white)](https://github.com/plankanban/planka/stargazers)  
+- **[Planka (`plankanban/planka`)](https://github.com/plankanban/planka)** [![GitHub_Stars](https://img.shields.io/github/stars/plankanban/planka?style=social&color=white)](https://github.com/plankanban/planka/stargazers)  
   Lightweight, real-time open-source Kanban board application for agile project teams, featuring multi-board workspaces, task checklists, and notifications.
 
-- **[Leantime (`Leantime/leantime`)](https://github.com/Leantime/leantime)** [![GitHub stars](https://img.shields.io/github/stars/Leantime/leantime?style=social&color=white)](https://github.com/Leantime/leantime/stargazers)  
+- **[Leantime (`Leantime/leantime`)](https://github.com/Leantime/leantime)** [![GitHub_Stars](https://img.shields.io/github/stars/Leantime/leantime?style=social&color=white)](https://github.com/Leantime/leantime/stargazers)  
   Strategic open-source project and portfolio management system combining lean canvas strategy boards, OKRs, Gantt timelines, Kanban tasks, and retrospectives.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Open-source relational spreadsheet with Python formulas, ideal for custom capital budget rollups, portfolio tracking, and resource capacity modeling.
 
-- **[Kanboard (`kanboard/kanboard`)](https://github.com/kanboard/kanboard)** [![GitHub stars](https://img.shields.io/github/stars/kanboard/kanboard?style=social&color=white)](https://github.com/kanboard/kanboard/stargazers)  
+- **[Kanboard (`kanboard/kanboard`)](https://github.com/kanboard/kanboard)** [![GitHub_Stars](https://img.shields.io/github/stars/kanboard/kanboard?style=social&color=white)](https://github.com/kanboard/kanboard/stargazers)  
   Minimalist, fast open-source Kanban project management software with WIP limits, swimlanes, and automated actions.
 
-- **[Baserow (`bram2w/baserow`)](https://github.com/bram2w/baserow)** [![GitHub stars](https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white)](https://github.com/bram2w/baserow/stargazers)  
+- **[Baserow (`bram2w/baserow`)](https://github.com/bram2w/baserow)** [![GitHub_Stars](https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white)](https://github.com/bram2w/baserow/stargazers)  
   Open-source no-code database and application builder empowering PMOs to construct custom project intake portals, portfolio registries, and automated webhook workflows.
 
-- **[Vikunja (`go-vikunja/vikunja`)](https://github.com/go-vikunja/vikunja)** [![GitHub stars](https://img.shields.io/github/stars/go-vikunja/vikunja?style=social&color=white)](https://github.com/go-vikunja/vikunja/stargazers)  
+- **[Vikunja (`go-vikunja/vikunja`)](https://github.com/go-vikunja/vikunja)** [![GitHub_Stars](https://img.shields.io/github/stars/go-vikunja/vikunja?style=social&color=white)](https://github.com/go-vikunja/vikunja/stargazers)  
   Fast, self-hostable open-source project and task management suite providing List, Gantt, Table, and Kanban views with CalDAV and Trello/Asana importers.
 
-- **[Redmine (`redmine/redmine`)](https://github.com/redmine/redmine)** [![GitHub stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
+- **[Redmine (`redmine/redmine`)](https://github.com/redmine/redmine)** [![GitHub_Stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
   Battle-tested, flexible open-source project management web application supporting hierarchical sub-projects, Gantt charts, calendars, role-based access control, time tracking, and a vast plugin ecosystem.
 
-- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Popular open-source web-based time-tracking and resource utilization platform supporting multi-user project/activity logging, budget burn-rate alerts, and client billing exports.
 
-- **[Bonsai / BlenderBIM & IfcOpenShell (`IfcOpenShell/IfcOpenShell`)](https://github.com/IfcOpenShell/IfcOpenShell)** [![GitHub stars](https://img.shields.io/github/stars/IfcOpenShell/IfcOpenShell?style=social&color=white)](https://github.com/IfcOpenShell/IfcOpenShell/stargazers)  
+- **[Bonsai / BlenderBIM & IfcOpenShell (`IfcOpenShell/IfcOpenShell`)](https://github.com/IfcOpenShell/IfcOpenShell)** [![GitHub_Stars](https://img.shields.io/github/stars/IfcOpenShell/IfcOpenShell?style=social&color=white)](https://github.com/IfcOpenShell/IfcOpenShell/stargazers)  
   Industry-standard open-source Building Information Modeling (BIM) and IFC toolkit enabling 4D/5D construction scheduling, quantity takeoffs, and engineering project controls alongside Procore-style workflows.
 
-- **[Timefold (`TimefoldAI/timefold-solver`)](https://github.com/TimefoldAI/timefold-solver)** [![GitHub stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
+- **[Timefold (`TimefoldAI/timefold-solver`)](https://github.com/TimefoldAI/timefold-solver)** [![GitHub_Stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
   Flagship open-source AI constraint solver in Java/Kotlin/Python automating complex multi-project resource leveling, crew rostering, and equipment scheduling under skill and deadline constraints.
 
-- **[GanttProject (`bardsoftware/ganttproject`)](https://github.com/bardsoftware/ganttproject)** [![GitHub stars](https://img.shields.io/github/stars/bardsoftware/ganttproject?style=social&color=white)](https://github.com/bardsoftware/ganttproject/stargazers)  
+- **[GanttProject (`bardsoftware/ganttproject`)](https://github.com/bardsoftware/ganttproject)** [![GitHub_Stars](https://img.shields.io/github/stars/bardsoftware/ganttproject?style=social&color=white)](https://github.com/bardsoftware/ganttproject/stargazers)  
   Cross-platform open-source desktop scheduling tool featuring Gantt charts, PERT network diagrams, resource load histograms, baselines, and MS Project import/export.
 
-- **[Taiga (`taigaio/taiga-back`)](https://github.com/taigaio/taiga-back)** [![GitHub stars](https://img.shields.io/github/stars/taigaio/taiga-back?style=social&color=white)](https://github.com/taigaio/taiga-back/stargazers)  
+- **[Taiga (`taigaio/taiga-back`)](https://github.com/taigaio/taiga-back)** [![GitHub_Stars](https://img.shields.io/github/stars/taigaio/taiga-back?style=social&color=white)](https://github.com/taigaio/taiga-back/stargazers)  
   Intuitive, feature-rich open-source Agile project management platform designed for cross-functional Scrum and Kanban teams with backlog grooming, burndown charts, and epics.
 
-- **[LibrePlan (`LibrePlan/libreplan`)](https://github.com/LibrePlan/libreplan)** [![GitHub stars](https://img.shields.io/github/stars/LibrePlan/libreplan?style=social&color=white)](https://github.com/LibrePlan/libreplan/stargazers)  
+- **[LibrePlan (`LibrePlan/libreplan`)](https://github.com/LibrePlan/libreplan)** [![GitHub_Stars](https://img.shields.io/github/stars/LibrePlan/libreplan?style=social&color=white)](https://github.com/LibrePlan/libreplan/stargazers)  
   Web-based open-source collaborative project planning, monitoring, and control system featuring WBS, Earned Value Management (EVM), resource allocation, and ERP integration.
 
 - **[ProjectLibre (`projectlibre` / SourceForge)](https://projectlibre.com)**  
@@ -145,3 +145,12 @@ Thank you for exploring this curated EPPM & PPM ecosystem! If you found this rep
 ## ⭐ Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Project-Portfolio-Management-EPPM&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Project-Portfolio-Management-EPPM&type=date&legend=top-left)
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Project-Portfolio-Management-EPPM&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Project-Portfolio-Management-EPPM_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Project-Portfolio-Management-EPPM_growth.svg">
+  </picture>
+</a>
