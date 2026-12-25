@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Primavera P6 EPPM & Primavera Unifier](https://oracle.com)**  
-
-  Global industry standard for capital project portfolio management, complex Critical Path Method (CPM) scheduling, resource leveling, Earned Value Management, and contract/cost controls.
-
-
-
-- **[Planview (Portfolios, Enterprise Architecture & AgilePlace)](https://planview.com)**  
-
-  Enterprise Portfolio Management and Value Stream Management platform aligning executive strategic investments and OKRs with capacity planning, financial forecasting, and Agile execution.
-
-
-
-- **[Smartsheet Enterprise](https://smartsheet.com)**  
-
-  Collaborative work and portfolio management platform uniting spreadsheet-style grids, dynamic Gantt timelines, Resource Management capacity heatmaps, and automated governance workflows.
-
-
-
-- **[Procore](https://procore.com)**  
-
-  Cloud construction and capital project management platform connecting owners, general contractors, and field teams across project financials, RFIs, submittals, schedules, and BIM models.
-
-
-
-- **[monday.com Enterprise](https://monday.com)**  
-
-  Composable Work OS providing multi-board portfolio rollups, Gantt dependencies, workload capacity widgets, enterprise-grade permissions, and no-code cross-team automations.
-
-
-
-- **[Asana Enterprise](https://asana.com)**  
-
-  Enterprise work and portfolio management platform linking company-wide Goals, multi-project Portfolios, timeline dependencies, workload balancing, and workflow automation.
-
-
-
-- **[Wrike Enterprise](https://wrike.com)**  
-
-  Collaborative enterprise work management suite featuring cross-tagging across portfolios, critical-path Gantt charts, dynamic intake forms, budgeting, and proofing approvals.
-
-
-
-- **[Atlassian Jira Align](https://atlassian.com)**  
-
-  Enterprise Agile planning platform connecting executive strategy and Scaled Agile Framework (SAFe) portfolios directly to team-level Jira epics, sprints, and cross-program dependencies.
-
-
-
-- **[Microsoft Project & Project Server / Planner](https://microsoft.com)**  
-
-  Ubiquitous enterprise scheduling platform offering Work Breakdown Structures (WBS), critical-path network diagrams, resource leveling, baseline tracking, and Power BI reporting.
-
-
-
-- **[ClickUp Enterprise](https://clickup.com)**  
-
-  All-in-one enterprise productivity and portfolio platform uniting hierarchical Spaces/Folders/Lists, Gantt timelines, sprints, Docs, whiteboards, and custom role permissions.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Project & Project Server / Planner](https://microsoft.com)** | Ubiquitous enterprise scheduling platform offering Work Breakdown Structures (WBS), critical-path network diagrams, resource leveling, baseline tracking, and Power BI reporting. | **Planner Plan 1:** $10/user/mo (billed annually); **Project Plan 3:** $30/user/mo (billed annually). | **30-day free trial** for premium Planner/Project features (basic task boards included with Microsoft 365). | ~$3.41T–$3.47T market cap (~$331.84B annual revenue) |
+| **[Oracle Primavera P6 EPPM & Primavera Unifier](https://oracle.com)** | Global industry standard for capital project portfolio management, complex Critical Path Method (CPM) scheduling, resource leveling, Earned Value Management, and contract/cost controls. | **P6 EPPM Cloud:** ~$305/user/mo (typically 25-user minimum); **Perpetual:** ~$4,240/user + ~22% annual support. | **No self-serve free trial**; temporary PoC/evaluation environments available only via sales demo or certified partner. | ~$1T market cap (~$77.8B TTM revenue) |
+| **[Atlassian Jira Align](https://atlassian.com)** | Enterprise Agile planning platform connecting executive strategy and Scaled Agile Framework (SAFe) portfolios directly to team-level Jira epics, sprints, and cross-program dependencies. | **Strategy Collection:** Starts at $77,400/yr for 1–50 users (~$129/user/mo floor; requires Jira Cloud Premium). | **No self-serve free trial**; demos and PoC evaluations arranged directly via Atlassian sales or partners. | ~$32B–$33B market cap (~$6.57B annual revenue) |
+| **[Procore](https://procore.com)** | Cloud construction and capital project management platform connecting owners, general contractors, and field teams across project financials, RFIs, submittals, schedules, and BIM models. | Starts at ~$11,000–$15,000/yr (based on Annual Construction Volume; includes unlimited users). | **No free tier or self-serve trial**; live or on-demand product demos available via sales. | ~$11.0B–$11.5B market cap (~$1.32B annual revenue) |
+| **[Smartsheet Enterprise](https://smartsheet.com)** | Collaborative work and portfolio management platform uniting spreadsheet-style grids, dynamic Gantt timelines, Resource Management capacity heatmaps, and automated governance workflows. | **Pro:** $9/user/mo (billed annually) or $12/user/mo (monthly); **Business:** $19–$24/user/mo. | **30-day free trial** of paid features (permanent free plan discontinued for new sign-ups; legacy free capped at 2 sheets, 2 editors, 500 MB). | ~$8.4B acquisition valuation (~$1.1B+ annual revenue) |
+| **[ClickUp Enterprise](https://clickup.com)** | All-in-one enterprise productivity and portfolio platform uniting hierarchical Spaces/Folders/Lists, Gantt timelines, sprints, Docs, whiteboards, and custom role permissions. | **Unlimited:** $7/user/mo (billed annually) or $10/mo (monthly); **Business:** $12/user/mo (annually). | **Free Forever:** Unlimited members & tasks; 100 MB storage, 100 automations/mo (5 active rules), limited Gantt/Dashboard uses. | ~$4B private valuation (~$300M+ ARR) |
+| **[monday.com Enterprise](https://monday.com)** | Composable Work OS providing multi-board portfolio rollups, Gantt dependencies, workload capacity widgets, enterprise-grade permissions, and no-code cross-team automations. | **Basic:** $9/seat/mo (billed annually, 3-seat minimum); **Standard:** $12/seat/mo; **Pro:** $19/seat/mo. | **Free Forever:** Max 2 seats, 3 boards, 200 items, 500 MB storage; no automations, integrations, or Gantt/timeline views. | ~$2.8B–$3.4B market cap (~$1.43B TTM revenue) |
+| **[Wrike Enterprise](https://wrike.com)** | Collaborative enterprise work management suite featuring cross-tagging across portfolios, critical-path Gantt charts, dynamic intake forms, budgeting, and proofing approvals. | **Team:** $10/user/mo (billed annually); **Business:** $25/user/mo (billed annually). | **Free Forever:** Unlimited users; 2 GB total storage, basic board/table views only (no Gantt, automations, or resource management). | ~$2.25B last disclosed acquisition valuation (~$140M–$275M est. ARR) |
+| **[Asana Enterprise](https://asana.com)** | Enterprise work and portfolio management platform linking company-wide Goals, multi-project Portfolios, timeline dependencies, workload balancing, and workflow automation. | **Starter:** $10.99/user/mo (billed annually) or $13.49/mo (monthly); **Advanced:** $24.99/user/mo (annually). | **Free Forever (Personal):** Max 2 users, 100 MB/file attachment limit, basic List/Board/Calendar views (no Timeline/Gantt or automations). | ~$1.7B–$1.76B market cap (~$846M TTM revenue) |
+| **[Planview (Portfolios, Enterprise Architecture & AgilePlace)](https://planview.com)** | Enterprise Portfolio Management and Value Stream Management platform aligning executive strategic investments and OKRs with capacity planning, financial forecasting, and Agile execution. | **Planview Portfolios:** ~$50,000–$100,000+/yr typical enterprise contract (quote-based). | **No free trial for Portfolios** (sales demo only); **30-day free trial** available for lighter tools (ProjectPlace & AgilePlace). | ~$1.6B+ private valuation (~$500M est. revenue) |
 
 
 
